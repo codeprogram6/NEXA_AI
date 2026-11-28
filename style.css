@@ -1,0 +1,244 @@
+/* NEXA AI - Premium Navy Theme */
+
+.stApp {
+    background: #0B1020;
+    color: #FFFFFF;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #111A30;
+    border-right: 1px solid #263653;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF;
+}
+
+/* Logo */
+.nexa-logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #60A5FA;
+    padding: 10px 0;
+}
+
+/* Header */
+.nexa-header {
+    padding: 25px 0;
+    margin-bottom: 20px;
+}
+
+.nexa-header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+.nexa-header p {
+    color: #C5CCDA;
+    font-size: 16px;
+}
+
+/* Welcome section */
+.nexa-welcome {
+    background: linear-gradient(135deg, #17233D, #1D2850);
+    border: 1px solid #34466B;
+    border-radius: 20px;
+    padding: 45px 25px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.nexa-welcome h2 {
+    color: #FFFFFF;
+    font-size: 30px;
+}
+
+.nexa-welcome p {
+    color: #D5DDF0;
+    font-size: 16px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.welcome-icon {
+    color: #60A5FA;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+/* Feature cards */
+.nexa-card {
+    background: #17233D;
+    border: 1px solid #34466B;
+    border-radius: 15px;
+    padding: 22px;
+    min-height: 140px;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+
+.nexa-card:hover {
+    border-color: #60A5FA;
+    transform: translateY(-3px);
+}
+
+.nexa-card h3 {
+    color: #60A5FA;
+    font-size: 19px;
+}
+
+.nexa-card p {
+    color: #D5DDF0;
+    font-size: 14px;
+}
+
+/* Status */
+.status-pill {
+    display: inline-block;
+    background: #123C35;
+    color: #6EE7B7;
+    border: 1px solid #16836B;
+    border-radius: 30px;
+    padding: 8px 16px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #2563EB, #7C3AED);
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px 15px;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover {
+    border: 1px solid #93C5FD;
+    box-shadow: 0 0 15px #2563EB55;
+}
+
+/* Chat messages */
+[data-testid="stChatMessage"] {
+    background: #17233D;
+    border: 1px solid #2D3D5D;
+    border-radius: 14px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+/* Chat input */
+[data-testid="stChatInput"] {
+    background: #17233D;
+    border: 1px solid #52678F;
+    border-radius: 14px;
+}
+
+[data-testid="stChatInput"] textarea {
+    color: #FFFFFF !important;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background: #17233D;
+    border: 1px dashed #52678F;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* Headings and text */
+h1, h2, h3, h4 {
+    color: #FFFFFF;
+}
+
+p, label, span {
+    color: #E2E8F0;
+}
+
+/* Expanders */
+[data-testid="stExpander"] {
+    background: #17233D;
+    border: 1px solid #34466B;
+    border-radius: 12px;
+}
+
+/* Inputs */
+.stTextInput input,
+.stTextArea textarea {
+    background: #17233D;
+    color: #FFFFFF;
+    border: 1px solid #52678F;
+    border-radius: 10px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B1020;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #34466B;
+    border-radius: 10px;
+}
+/* Chat input text visibility */
+[data-testid="stChatInput"] textarea {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    background-color: #FFFFFF !important;
+    caret-color: #000000 !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #555555 !important;
+    -webkit-text-fill-color: #555555 !important;
+    opacity: 1;
+}
+/* Chat History */
+.nexa-logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #60A5FA;
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+/* Download Button */
+.stDownloadButton > button {
+    background: linear-gradient(90deg, #2563EB, #7C3AED);
+    color: white !important;
+    border: none;
+    border-radius: 9px;
+    font-weight: 600;
+}
+
+/* Chat text visibility */
+[data-testid="stChatInput"] textarea {
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    background-color: #FFFFFF !important;
+    caret-color: #000000 !important;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #555555 !important;
+    -webkit-text-fill-color: #555555 !important;
+}
